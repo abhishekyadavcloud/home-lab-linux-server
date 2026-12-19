@@ -20,3 +20,9 @@ I restored a non-working old PC and turned it into a Linux home server.
 
 - Add monitoring with Grafana
 - Automate backups
+
+## Project Continuation
+
+On 19 December 2026, I extended my home lab experience into cloud infrastructure monitoring using Oracle Cloud, Prometheus, Grafana, and Node Exporter.
+
+[View Cloud Infrastructure Monitoring Project](https://github.com/abhishekyadavcloud/cloud-infrastructure-monitoring)
